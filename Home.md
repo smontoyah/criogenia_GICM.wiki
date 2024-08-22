@@ -1,4 +1,4 @@
-# Cryogenic Temperature Electronic Component Characterization System
+# Characterization System FOR Electronic Components under Cryogenic Conditions 
 
 Author: Sebastián Montoya
 
